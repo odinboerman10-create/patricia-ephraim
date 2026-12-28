@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patricia Ephraim — Grand Lux Realty, Inc. | New Castle &amp; Westchester County</title>
+<meta name="description" content="Patricia Ephraim of Grand Lux Realty, Inc. represents buyers and sellers in New Castle and throughout Westchester County, NY.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#16233c;
+    --navy-deep:#0f1930;
+    --cream:#faf7f1;
+    --sand:#ece4d4;
+    --gold:#b08d57;
+    --ink:#2b2b28;
+    --muted:#6d6a61;
+    --line:#ddd3bf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Jost',Helvetica,Arial,sans-serif;
+    font-weight:300;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    font-size:17px;
+  }
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;color:var(--navy);line-height:1.15}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,247,241,.96);
+    border-bottom:1px solid var(--line);
+    backdrop-filter:blur(6px);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+  .brand{text-decoration:none;line-height:1.2}
+  .brand .name{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+  .brand .firm{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-top:2px}
+  .nav-links{display:flex;gap:30px;list-style:none}
+  .nav-links a{
+    text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    font-weight:400;color:var(--navy);padding:6px 0;border-bottom:1px solid transparent;
+  }
+  .nav-links a:hover{border-bottom-color:var(--gold)}
+  .nav-cta{
+    text-decoration:none;background:var(--navy);color:var(--cream);
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+    padding:11px 20px;border-radius:2px;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--navy-deep)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;color:#fff;text-align:center;
+    background:var(--navy-deep);
+  }
+  .hero img.hero-bg{
+    width:100%;height:78vh;min-height:480px;object-fit:cover;opacity:.55;
+  }
+  .hero-content{
+    position:absolute;inset:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;padding:24px;
+  }
+  .hero .eyebrow{
+    font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#e8dcc2;font-weight:400;margin-bottom:18px;
+  }
+  .hero h1{color:#fff;font-size:clamp(46px,8vw,84px);font-weight:600;letter-spacing:.01em}
+  .hero .firm-line{
+    font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;
+    font-size:clamp(20px,3.4vw,28px);color:#efe7d3;margin-top:10px;
+  }
+  .hero .rule{width:64px;height:1px;background:var(--gold);margin:26px auto}
+  .hero p.lede{max-width:560px;font-size:clamp(16px,2.4vw,19px);color:#f3eee1;font-weight:300}
+  .hero-buttons{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:34px}
+  .btn{
+    text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+    padding:15px 30px;border-radius:2px;display:inline-block;
+  }
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#9a7a49}
+  .btn-outline{border:1px solid rgba(255,255,255,.85);color:#fff}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+
+  /* ---------- Sections ---------- */
+  section{padding:88px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 52px}
+  .section-head .eyebrow{
+    font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px;
+  }
+  .section-head h2{font-size:clamp(32px,5vw,44px)}
+  .section-head p{color:var(--muted);margin-top:14px}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .about-grid img{border-radius:3px;width:100%;height:100%;object-fit:cover;min-height:320px}
+  .about-copy h2{font-size:clamp(30px,4.4vw,40px);margin-bottom:18px}
+  .about-copy p{color:#45433d;margin-bottom:16px}
+  .about-copy p:last-of-type{margin-bottom:0}
+  .about-sign{
+    margin-top:26px;padding-top:22px;border-top:1px solid var(--line);
+    font-size:14px;letter-spacing:.06em;color:var(--muted);
+  }
+  .about-sign strong{color:var(--navy);font-weight:500}
+
+  /* Services */
+  .services{background:var(--navy);color:#e9e4d6}
+  .services .section-head h2{color:#fff}
+  .services .section-head p{color:#c9c2ae}
+  .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .service-card{
+    background:var(--navy-deep);border:1px solid rgba(236,228,212,.16);
+    padding:44px 40px;border-radius:3px;
+  }
+  .service-card h3{color:#fff;font-size:30px;margin-bottom:8px}
+  .service-card .card-sub{
+    font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px;
+  }
+  .service-card p{color:#cfc8b4;margin-bottom:22px}
+  .steps{list-style:none}
+  .steps li{
+    display:flex;gap:16px;padding:13px 0;border-top:1px solid rgba(236,228,212,.14);
+  }
+  .steps li:first-child{border-top:none;padding-top:2px}
+  .steps .num{
+    font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;color:var(--gold);
+    line-height:1.2;min-width:26px;font-weight:600;
+  }
+  .steps .step-title{font-weight:500;color:#f2ecdc;display:block;letter-spacing:.02em}
+  .steps .step-text{font-size:15px;color:#bdb5a0}
+
+  /* Listings */
+  .listings-panel{
+    display:grid;grid-template-columns:1.15fr 1fr;border:1px solid var(--line);
+    border-radius:3px;overflow:hidden;background:#fff;
+  }
+  .listings-panel img{width:100%;height:100%;object-fit:cover;min-height:300px}
+  .listings-copy{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+  .listings-copy h3{font-size:32px;margin-bottom:14px}
+  .listings-copy p{color:var(--muted);margin-bottom:28px}
+  .btn-navy{background:var(--navy);color:var(--cream);align-self:flex-start}
+  .btn-navy:hover{background:var(--navy-deep)}
+
+  /* Contact */
+  .contact{background:var(--sand);text-align:center}
+  .contact h2{font-size:clamp(32px,5vw,46px)}
+  .contact p{max-width:540px;margin:16px auto 0;color:#55524a}
+  .contact .btn{margin-top:34px}
+  .contact .where{
+    margin-top:30px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:400;
+  }
+
+  /* Footer */
+  footer{background:var(--navy-deep);color:#b7b09c;padding:44px 0;text-align:center}
+  footer .f-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;color:#fff;font-weight:600}
+  footer .f-firm{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:4px;font-weight:500}
+  footer .f-meta{font-size:14px;margin-top:16px;color:#98917c}
+  footer .f-fine{font-size:12px;margin-top:20px;color:#6f6a58}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:820px){
+    .nav-links{display:none}
+    .about-grid{grid-template-columns:1fr;gap:36px}
+    .service-grid{grid-template-columns:1fr}
+    .listings-panel{grid-template-columns:1fr}
+    .listings-copy{padding:38px 28px}
+    section{padding:64px 0}
+    .hero img.hero-bg{height:70vh;min-height:420px}
+    .service-card{padding:36px 28px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="name">Patricia Ephraim</span>
+      <span class="firm">Grand Lux Realty, Inc.</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#buying">Buying</a></li>
+      <li><a href="#selling">Selling</a></li>
+      <li><a href="#listings">Listings</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="top">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=2000&q=80" alt="A classic Westchester County home">
+  <div class="hero-content">
+    <div class="eyebrow">New Castle &amp; Westchester County</div>
+    <h1>Patricia Ephraim</h1>
+    <div class="firm-line">Grand Lux Realty, Inc.</div>
+    <div class="rule"></div>
+    <p class="lede">Representing buyers and sellers across New Castle and Westchester County — with local knowledge, honest guidance, and attention to every detail of your move.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-gold" href="#buying">Buying a Home</a>
+      <a class="btn btn-outline" href="#selling">Selling Your Home</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="A beautiful home exterior in Westchester County">
+    <div class="about-copy">
+      <h2>Meet Patricia</h2>
+      <p>Patricia Ephraim is a real estate agent with Grand Lux Realty, Inc., serving the town of New Castle and communities throughout Westchester County, New York.</p>
+      <p>Whether you are purchasing your first home, moving up, or preparing to sell a home full of memories, Patricia works with you at every step — from the first conversation to the closing table — so each decision is made with clear information and confidence.</p>
+      <p>Her approach is simple: know the local market, communicate clearly, and always put the client's goals first.</p>
+      <div class="about-sign"><strong>Patricia Ephraim</strong> &nbsp;·&nbsp; Grand Lux Realty, Inc. &nbsp;·&nbsp; New Castle, NY</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How I Can Help</div>
+      <h2>Buying &amp; Selling, Handled with Care</h2>
+      <p>Full representation for buyers and sellers — a clear process from first steps to final signature.</p>
+    </div>
+    <div class="service-grid">
+
+      <div class="service-card" id="buying">
+        <h3>Buying a Home</h3>
+        <div class="card-sub">For Buyers</div>
+        <p>Find the right home in New Castle or anywhere in Westchester County, and move forward with a guide who knows the area street by street.</p>
+        <ul class="steps">
+          <li><span class="num">1</span><span><span class="step-title">Conversation &amp; Goals</span><span class="step-text">We talk through your timeline, budget, and what home means to you.</span></span></li>
+          <li><span class="num">2</span><span><span class="step-title">Home Search &amp; Tours</span><span class="step-text">Curated listings matched to your needs, with honest insight on each property and neighborhood.</span></span></li>
+          <li><span class="num">3</span><span><span class="step-title">Offer &amp; Negotiation</span><span class="step-text">A well-prepared offer, negotiated firmly and fairly on your behalf.</span></span></li>
+          <li><span class="num">4</span><span><span class="step-title">Closing &amp; Keys</span><span class="step-text">Guidance through inspections, contracts, and closing — right up to the moment the keys are yours.</span></span></li>
+        </ul>
+      </div>
+
+      <div class="service-card" id="selling">
+        <h3>Selling Your Home</h3>
+        <div class="card-sub">For Sellers</div>
+        <p>Present your home at its best and reach qualified buyers, with pricing and marketing grounded in the Westchester market.</p>
+        <ul class="steps">
+          <li><span class="num">1</span><span><span class="step-title">Valuation &amp; Pricing</span><span class="step-text">A pricing strategy based on current local sales and your home's unique strengths.</span></span></li>
+          <li><span class="num">2</span><span><span class="step-title">Preparation</span><span class="step-text">Practical guidance on repairs, decluttering, and staging that make a difference.</span></span></li>
+          <li><span class="num">3</span><span><span class="step-title">Marketing &amp; Showings</span><span class="step-text">Professional presentation of your home to the widest pool of serious buyers.</span></span></li>
+          <li><span class="num">4</span><span><span class="step-title">Offers &amp; Closing</span><span class="step-text">Careful review of every offer and steady management of the path to a smooth closing.</span></span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LISTINGS -->
+<section id="listings">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Stay Current</div>
+      <h2>Current Listings &amp; Open Houses</h2>
+    </div>
+    <div class="listings-panel">
+      <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1400&q=80" alt="A white colonial-style home in Westchester County">
+      <div class="listings-copy">
+        <h3>See What's on the Market</h3>
+        <p>Patricia shares her current listings, upcoming open houses, and local market updates on Facebook. Follow along there for the latest homes available in New Castle and across Westchester County.</p>
+        <a class="btn btn-navy" href="https://www.facebook.com/103211989375852" target="_blank" rel="noopener">View Listings on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Start the Conversation</h2>
+    <p>Thinking about buying or selling in New Castle or Westchester County? Reach out to Patricia to ask a question or schedule a time to talk — no pressure, just a conversation about your goals.</p>
+    <a class="btn btn-gold" href="tel:+18452705408">Call (845) 270-5408</a>
+    <a class="btn btn-navy" href="https://www.facebook.com/103211989375852" target="_blank" rel="noopener">Message Patricia on Facebook</a>
+    <div class="where">Grand Lux Realty, Inc. &nbsp;·&nbsp; New Castle, New York</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-name">Patricia Ephraim</div>
+    <div class="f-firm">Grand Lux Realty, Inc.</div>
+    <div class="f-meta">Serving New Castle &amp; Westchester County, New York</div>
+    <div class="f-fine">Equal Housing Opportunity. All information deemed reliable but not guaranteed.</div>
+  </div>
+</footer>
+
+</body>
+</html>
